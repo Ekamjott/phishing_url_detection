@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Phishing URL Detector</title>
+    </head>
+    <body>
+        <h1>Phishing URL Detector</h1>
+        <form method="POST" action="/">
+            <label for="url">Enter URL:</label>
+            <input type="text" id="url" name="url" required>
+            <button type="submit">Check</button>
+        </form>
+        {% if result %}
+            <p>The URL is: {{ result }}</p>
+        {% endif %}
+    </body>
+</html>

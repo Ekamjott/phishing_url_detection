@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: blue;
+    padding-top: 50px;
+}
+h1 {
+    color: white;
+    font-size: 36px;
+}
+input{
+    width: 300px;
+    padding: 10px;
+}
+button {
+    padding: 10px 20px;
+    background-color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}

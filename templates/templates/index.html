@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>phishing url detection</title>
+        <link rel="stylesheet"href="{{ url_for('static', filename='style.css') }}">
+    </head>
+    <body>
+        <h1>phishing url detection</h1>
+        <form method="POST">
+            <input type="text" name="url" placeholder="Enter URL to check">
+            <button type="submit">Check URL</button>
+        </form>
+        {% if result %}
+            <h2>{{ result }}</h2>
+        {% endif %}
+    </body>
+</html>
